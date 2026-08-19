@@ -1,0 +1,9 @@
+﻿check,value
+raw_rows,80120
+duplicate_user_rows_removed,120
+missing_latency_imputed,80
+invalid_group_rows,0
+invalid_binary_values,0
+invalid_dates,0
+clean_rows,80000
+unique_users,80000

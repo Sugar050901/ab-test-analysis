@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "seed": 20260814,
+  "unique_users": 80000,
+  "raw_rows": 80120,
+  "duplicate_rows_added": 120,
+  "missing_latency_values": 80,
+  "experiment_window": [
+    "2026-07-01",
+    "2026-07-21"
+  ],
+  "assignment": "1:1 randomized, exactly balanced before duplicate injection",
+  "primary_metric": "purchase conversion rate"
+}

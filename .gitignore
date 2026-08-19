@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.db
+reports/figures/*.png
+!reports/figures/*.png
+!data/raw/.gitkeep
+!data/processed/.gitkeep

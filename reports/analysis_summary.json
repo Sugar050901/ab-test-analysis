@@ -1,0 +1,16 @@
+{
+  "users": 80000,
+  "control_purchase_rate": 0.0997,
+  "treatment_purchase_rate": 0.112175,
+  "absolute_lift": 0.012475,
+  "relative_lift": 0.12512537612838515,
+  "p_value": 9.894032108815432e-09,
+  "ci_95": [
+    0.008210573275670574,
+    0.016739426724329425
+  ],
+  "srm_p_value": 1.0,
+  "latency_delta_ms": 57.04674375000002,
+  "refund_p_value": 0.8097790115880125,
+  "ship_recommendation": true
+}

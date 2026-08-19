@@ -1,0 +1,6 @@
+﻿guardrail,value,threshold,passed
+sample_ratio_mismatch_p_value,1.0,>= 0.05,True
+revenue_per_user_p_value,1.8467510820156287e-08,informational,True
+latency_delta_ms,57.04674375000002,< 100 ms,True
+latency_p_value,0.0,informational,True
+refund_rate_p_value,0.8097790115880125,>= 0.05,True
